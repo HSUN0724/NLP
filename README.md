@@ -1,9 +1,12 @@
-# NLP 作業
+# NLP 實作專案
 
-> 每份作業也有獨立的 repository：
-> [NLP-HW1](https://github.com/HSUN0724/NLP-HW1)｜[NLP-HW2](https://github.com/HSUN0724/NLP-HW2)｜[NLP-HW3](https://github.com/HSUN0724/NLP-HW3)
+> 每個專案也有獨立的 repository：
+> [中文情緒分類（BERT）](https://github.com/HSUN0724/bert-chinese-emotion-classifier)｜[多輪對話 LoRA 微調（Qwen2.5）](https://github.com/HSUN0724/qwen-lora-multiturn-chat)｜[RAG 健康諮詢小幫手](https://github.com/HSUN0724/rag-health-assistant)
+>
+> 專案背景：AI 課程 NLP 單元的實作題目，完成後整理成可獨立重現的專案（附完整訓練紀錄與評估）。
 
-| 作業 | 主題 | 方法 | 結果 |
+
+| 專案 | 主題 | 方法 | 結果 |
 | --- | --- | --- | --- |
 | [NLP1](NLP1/) | 中文多元情緒分類（8 種語調） | 微調 `bert-base-chinese` | 測試集準確率 89.18%（v1，3 epochs） |
 | [NLP2](NLP2/) | 土味情話多輪對話專家 | `Qwen2.5-1.5B-Instruct` + LoRA | 微調後能穩定說土味情話，原始模型則完全不會（見 NLP2 README 6.3） |
@@ -36,7 +39,7 @@
 
 - Python 3.10+、支援 CUDA 的 PyTorch
 - 訓練硬體：NVIDIA GeForce RTX 5050 Laptop GPU（8GB）
-- 各作業的套件列在各自資料夾的 `requirements.txt`
+- 各專案的套件列在各自資料夾的 `requirements.txt`
 - NLP3 另需安裝 [Ollama](https://ollama.com/download) 執行地端模型
 
 > 訓練出的模型權重檔案較大，沒有上傳；依各資料夾 README 的步驟執行即可重現。
