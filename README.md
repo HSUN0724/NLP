@@ -2,8 +2,6 @@
 
 > 每個專案也有獨立的 repository：
 > [中文情緒分類（BERT）](https://github.com/HSUN0724/bert-chinese-emotion-classifier)｜[多輪對話 LoRA 微調（Qwen2.5）](https://github.com/HSUN0724/qwen-lora-multiturn-chat)｜[RAG 健康諮詢小幫手](https://github.com/HSUN0724/rag-health-assistant)
->
-> 專案背景：AI 課程 NLP 單元的實作題目，完成後整理成可獨立重現的專案（附完整訓練紀錄與評估）。
 
 
 | 專案 | 主題 | 方法 | 結果 |
